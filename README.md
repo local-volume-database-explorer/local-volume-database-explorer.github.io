@@ -23,7 +23,7 @@ The references for each galaxy (distance, photometry, velocity and so on) are ca
 - **Tully et al. (2026)** replaces the LVDB distance where theirs is a TRGB distance and differs by more than 0.1 mag, about their stated 5% accuracy: IC 342, M51, NGC 55, NGC 253, NGC 3621, NGC 6946 and SagDIG.
 - **Other papers** replace LVDB distances that the literature contradicts: NGC 1042, NGC 4151, NGC 4424 and UGC 7636. NGC 1042 is disputed, and UGC 7636 is placed at the distance of M49.
 - **Companions:** NGC 5195 is placed at the distance of M51. Satellites with LVDB method `host` move with their host.
-- **Added:** the 55 Table B1 galaxies that are not in LVDB v1.1.3. Of these, 17 do not have TRGB distances. Their stellar masses are from WISE W1 and typically run 0.3 dex below the LVDB's.
+- **Added:** the 55 Table B1 galaxies that are not in LVDB v1.1.3. Of these, 16 do not have TRGB distances. Their stellar masses are from WISE W1 and typically run 0.3 dex below the LVDB's.
 - **Zero point:** Table B1 distances are raised by 0.05 mag before use. They are that much nearer than the same team's earlier values, which most LVDB TRGB distances follow, and the paper does not explain the offset.
 
 Luminosities, masses, sizes and separations are rescaled to the revised distances in the browser. The LVDB block itself is never edited.
