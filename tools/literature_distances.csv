@@ -1,0 +1,6 @@
+key,method,dm,err,ref,follow,note
+ngc_4151,cepheid,30.99,0.06,Yuan2020ApJ...902...26Y,,"LVDB has a Tully-Fisher distance of 3.9 Mpc, which leaves a peculiar velocity above +700 km/s."
+ngc_4424,trgb,31.00,0.07,Hatt2018ApJ...861..104H,,"LVDB has 4.1 Mpc from HyperLeda. Host of SN 2012cg, in the Virgo cluster."
+ngc_1042,tf,30.65,0.4,Monelli2019ApJ...880L..11M,,"LVDB has 4.2 Mpc, which leaves a peculiar velocity above +1000 km/s. Disputed: 13.5 Mpc here, but about 18-20 Mpc if it belongs to the NGC 1052 group."
+ugc_07636,assoc,31.20,0.2,Lee1997AJ....114.1824L,,"LVDB has a Tully-Fisher distance of 5.2 Mpc. Tidally interacting with NGC 4472 (M49) in Virgo, whose distance is used."
+ngc_5195,host,,,,ngc_5194,"Interacting with NGC 5194 (M51), so placed at its distance. LVDB has 7.66 Mpc from surface brightness fluctuations."
